@@ -1,31 +1,16 @@
 # Look Up
 
-A macOS-style **dictionary lookup** popup for [Omarchy](https://omarchy.org).
-Select a word anywhere (or just type one), press a hotkey, and get its
-definition in a clean, theme-aware popup — offline, instantly.
+Select a word in [Omarchy](https://omarchy.org) and press the lookup shortcut. You can also type a word into the popup. Webster's 1913 works offline. Add more dictionaries in `config.json` and choose the order their definitions appear in.
 
-![Look Up showing the Webster's 1913 definition of “dictionary”](preview.png)
+![Look Up showing the definition of "dictionary" in Webster's 1913](preview.png)
 
-Unlike a single-source lookup, Look Up is built around **multiple dictionaries
-shown in an order you choose**, exactly like the source list in macOS
-Dictionary. It ships with **Webster's 1913** as its offline base dictionary,
-and you can add more and reorder them whenever you like.
+## Looking up a word
 
-## Features
+The shortcut reads the Wayland primary selection. Press Enter to search, Esc to clear or close, or click outside the popup to dismiss it. A right-click also closes it.
 
-- **macOS-style lookup** — reads the word you have highlighted (Wayland primary
-  selection) and shows its definition; or type any word into the search box.
-- **Multiple dictionaries, your order** — every dictionary in `config.json` is
-  consulted and rendered as its own section, top to bottom, in list order.
-- **Webster's 1913, fully offline** — ~102k headwords in a bundled SQLite
-  database. No network, no API keys, no account. Nothing you look up leaves
-  your machine.
-- **Smart matching** — resolves inflections (`running` → *run*, `berries` →
-  *berry*) and offers "did you mean…" suggestions when a word isn't found.
-- **Theme-native** — colors, fonts, corners and borders all follow your active
-  Omarchy theme automatically.
-- **Keyboard-first** — type to search, `Enter` to look up, `Esc` to clear or
-  close. Click a suggestion to jump to it. Click away or right-click to dismiss.
+The bundled SQLite dictionary contains about 102,000 headwords. Searches stay on your machine. Look Up tries the base form of a word (`running` becomes `run`) and suggests similar spellings if it finds no match. Click a suggestion to look it up.
+
+Each dictionary gets a section. The popup uses your Omarchy theme's colors, fonts, corners and borders.
 
 ## Requirements
 
